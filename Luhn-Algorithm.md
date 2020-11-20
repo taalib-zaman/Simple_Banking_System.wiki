@@ -37,4 +37,4 @@ If the customer chooses ‘Log into account’, you should ask to enter card inf
 
 After the information has been entered correctly, you should allow the user to check the account balance; after creating the account, the balance should be 0. It should also be possible to log out of the account and exit the program.
 
-For implementation refer to 
+For implementation refer to folder : Simple_Banking_System/Simple Banking System/task/banking/banking.py for described changes.
