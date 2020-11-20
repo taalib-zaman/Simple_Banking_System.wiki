@@ -55,6 +55,8 @@ If the customer chooses ‘Log into account’, you should ask them to enter the
 
 After all information is entered correctly, you should allow the user to check the account balance; right after creating the account, the balance should be 0. It should also be possible to log out of the account and exit the program.
 
+### Example
+
 1. Create an account
 2. Log into account
 0. Exit
